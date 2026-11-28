@@ -1,0 +1,32 @@
+body { background: #f0f2f5; font-family: 'Segoe UI', Tahoma, sans-serif; }
+h1 { color: #0d6efd; font-weight: 800; }
+.card { border: none; border-radius: 16px; }
+.student-item { transition: .3s; }
+.student-item:hover { transform: translateX(-5px); background: #f8f9fa; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
